@@ -1,5 +1,7 @@
 # C4 Service Analysis Skills (Sample)
 
+The full description is in a [separate article](https://medium.com/@ondrej-popelka/documenting-architecture-of-a-mid-size-chaos-f75695f04990).
+
 This repository contains a small set of [Agent Skills](https://www.anthropic.com/news/skills)
 that guide an LLM agent through analyzing a backend service and extracting its
 dependencies into a [C4 architecture model](https://c4model.com/) expressed in
